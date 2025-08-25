@@ -1,0 +1,37 @@
+{
+    "title": {
+        "login": "Login",
+        "welcome": "Welcome",
+        "userList": "User List"
+    },
+
+    "label": {
+        "mail": "Mail",
+        "password": "Password",
+        "itemsPerPagination": "Row per page:"
+    },
+
+    "button": {
+        "login": "Login",
+        "LogOut": "Log out"
+    },
+    
+    "menu": {
+        "home": "Home",
+        "user": "Users"
+    },
+
+    "columnName": {
+        "firstLastNames": "First and last names",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status"
+    },
+
+    "text": {
+        "admin": "Administrator",
+        "user": "User",
+        "sales": "Sales",
+        "active": "Active"
+    }
+}
